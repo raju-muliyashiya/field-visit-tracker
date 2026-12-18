@@ -2,7 +2,7 @@
 
 Fieldline is an offline-first Flutter application for field agents who record small-shop visits throughout the day. Every visit is written to SQLite before any synchronization attempt, so saving does not depend on network availability.
 
-The project implements the ID8NXt **Works without signal** assignment with two screens, local persistence, foreground synchronization, deterministic failure simulation, Riverpod state management, GoRouter navigation and automated database and synchronization tests.
+The app provides two screens, local persistence, foreground synchronization, deterministic failure simulation, Riverpod state management, GoRouter navigation and automated database and synchronization tests.
 
 ## Features
 
@@ -296,7 +296,7 @@ Widget tests cover required-field validation and the local save-to-dashboard flo
 - Synchronization runs only while the application is in the foreground.
 - Connectivity events report a network type and cannot prove end-to-end internet access.
 - The application is single-device and does not implement remote conflict resolution.
-- Authentication, maps, photos, analytics and a real backend are intentionally outside the assignment scope.
+- Authentication, maps, photos, analytics and a real backend are intentionally out of scope.
 
 ## Improvements with additional time
 
